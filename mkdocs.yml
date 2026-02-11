@@ -1,0 +1,23 @@
+site_name: Indonesian NLP Toolkit
+site_url: https://github.com/indonesian-nlp/indonesian-nlp-toolkit
+repo_url: https://github.com/indonesian-nlp/indonesian-nlp-toolkit
+edit_uri: edit/main/docs/
+
+nav:
+    - Home: index.md
+    - Getting Started: getting-started.md
+    - API Reference: api-reference.md
+    - Contributing: contributing.md
+
+theme:
+    name: material
+    highlightjs: true
+
+plugins:
+    - search
+
+markdown_extensions:
+    - admonition
+    - pymdownx.highlight:
+        anchor_linenums: true
+    - pymdownx.superfences
