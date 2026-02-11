@@ -1,0 +1,17 @@
+nltk
+Sastrawi
+scikit-learn
+pandas
+fastapi
+uvicorn
+streamlit
+typer
+pytest
+black
+isort
+mkdocs
+httpx
+pylint
+pre-commit
+pytest-cov
+mkdocs-material
